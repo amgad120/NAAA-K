@@ -1,0 +1,26 @@
+#include <iostream>
+using namespace std;
+
+int multiply(int a, int b) {
+    int result = 0;
+    for (int i = 0; i < b; i++) {
+        result += a;
+    }
+    return result;
+}
+
+int main() {
+    int x = 5;
+    int y = 0;
+    int z = multiply(x, 3);
+
+    if (z = 15) {
+        cout << "Result is 15" << endl;
+    }
+
+    int arr[5];
+    arr[6] = 10;
+
+    cout << "Done!" << endl;
+    return 0;
+}
